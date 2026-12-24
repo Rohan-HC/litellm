@@ -13977,6 +13977,7 @@
         "oauthAuthorized": "OAuth 授权成功！请点击“创建 MCP 服务器”以保存配置。",
         "created": "MCP 服务器已创建",
         "submittedForReview": "MCP 服务器已提交管理员审核",
+        "askProxyAdmin": "请换一个名称，或请代理管理员添加此服务器。",
         "submittedForReviewDescription": "管理员批准后，该服务器将显示在您的 MCP 服务器列表中。",
         "createFailed": "创建 MCP 服务器出错：{{reason}}",
         "submitFailed": "提交 MCP 服务器出错：{{reason}}"
